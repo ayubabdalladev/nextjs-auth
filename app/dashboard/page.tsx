@@ -1,0 +1,9 @@
+
+export default function DashboardPage() {
+  return (
+    <div className="flex flex-col items-center justify-center min-h-screen bg-gray-100 dark:bg-gray-900">
+      <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100">Welcome to your Dashboard</h1>
+      <p className="mt-2 text-lg text-gray-600 dark:text-gray-400">You have successfully logged in.</p>
+    </div>
+  );
+}
